@@ -16,8 +16,8 @@
 #include "lwip/stats.h"
 
 // ======================= CONFIGURAÇÃO =======================
-const char* WIFI_SSID = "Felipe";
-const char* WIFI_PASS = "Alice02@";
+const char* WIFI_SSID = "seuwifi";
+const char* WIFI_PASS = "senhadowifi";
 const char* HOSTNAME  = "esp32-painel";
 
 #ifdef RGB_BUILTIN
